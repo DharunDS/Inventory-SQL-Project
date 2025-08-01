@@ -1,0 +1,1 @@
+# Inventory Management SQL ProjectThis SQL project tracks product details and inventory stock.## Tables- **Products**: Stores product info- **Inventory**: Stores quantity and price## Features- Join tables- Calculate total stock value
